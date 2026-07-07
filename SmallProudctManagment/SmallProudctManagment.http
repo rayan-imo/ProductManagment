@@ -1,0 +1,6 @@
+@SmallProudctManagment_HostAddress = http://localhost:5212
+
+GET {{SmallProudctManagment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
